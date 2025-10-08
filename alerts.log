@@ -1,0 +1,54 @@
+
+[SUSPICIOUS] Packet detected!
+Time: 2025-10-07 03:16:51
+source: 192.168.1.1
+destination: 10.0.0.1
+port: 22
+payload: india
+protocol: TCP
+
+
+[NON-SUSPICIOUS] Packet detected!
+Time: 2025-10-07 03:16:51
+source: 10.0.0.2
+destination: 192.168.1.1
+port: 20
+payload: choti
+protocol: TCP
+
+
+[SUSPICIOUS] Packet detected!
+Time: 2025-10-07 03:16:51
+source: 10.0.0.3
+destination: 192.168.1.1
+port: 443
+payload: unknowrai
+protocol: TCP
+
+
+[SUSPICIOUS] Packet detected!
+Time: 2025-10-07 16:34:55
+source: 192.168.1.1
+destination: 10.0.0.1
+port: 22
+payload: india
+protocol: TCP
+
+
+[NON-SUSPICIOUS] Packet detected!
+Time: 2025-10-07 16:34:55
+source: 10.0.0.2
+destination: 192.168.1.1
+port: 20
+payload: choti
+protocol: TCP
+
+
+[SUSPICIOUS] Packet detected!
+Time: 2025-10-07 16:34:55
+source: 10.0.0.3
+destination: 192.168.1.1
+port: 443
+payload: unknowrai
+protocol: TCP
+
